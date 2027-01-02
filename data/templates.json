@@ -1,0 +1,222 @@
+{
+  "extractive_qa": {
+    "es": {
+      "s0": "Copia solo el fragmento más corto que responda a la pregunta, sin cambiar ni añadir nada.\n\n{context}\n\n{question}",
+      "s1": "Se ruega que reproduzca únicamente el pasaje más breve del documento que dé respuesta a la pregunta, sin modificaciones ni comentarios.\n\nDocumento: {context}\n\nPregunta: {question}",
+      "s2": "¿Me puedes contestar con las menos palabras posibles, tal como aparecen seguidas en el texto? No hace falta que añadas nada más.\n\n{context}\n\n{question}",
+      "s3": "Como responsable de edición, localiza en el original la respuesta más breve a la consulta. Entrega solo ese recorte literal, sin notas.\n\nOriginal: {context}\n\nConsulta: {question}",
+      "s4": "{question}\n\n{context}\n\nExtrae de la lectura anterior solo la porción más corta que conteste a lo planteado. Déjala tal cual, sin explicaciones."
+    },
+    "en": {
+      "s0": "Copy only the shortest exact span that answers the question.\n\nPassage: {context}\nQuestion: {question}",
+      "s1": "Please limit your response to the briefest excerpt from the document that fully answers the question. Reproduce it verbatim, without commentary.\n\nDocument: {context}\nQuestion: {question}",
+      "s2": "Could you give me just the fewest words in a row that answer this, exactly as they appear here?\n\n{context}\n\n{question}",
+      "s3": "As a fact-checker, find the shortest passage fragment that answers the query. Submit that fragment alone, word for word.\n\nSource: {context}\nQuery: {question}",
+      "s4": "Question first: {question}\n\nPassage: {context}\n\nWhat is the shortest answer you can lift directly from the passage? Write it exactly as printed and add nothing else."
+    },
+    "zh": {
+      "s0": "从原文中逐字抄出能回答问题的最短片段，别加解释。\n原文：{context}\n问题：{question}",
+      "s1": "请依据下列材料作答。仅填写足以回答所提问题的最短连续原文，不得改写或附加说明。\n材料：{context}\n所提问题：{question}",
+      "s2": "帮我读读这段话：\n{context}\n我想问的是：{question}\n把里面能答清楚这事的最短一段话照抄给我就好，别的不用写。",
+      "s3": "你负责校对问答稿。请在稿件中找出能完整回答提问的最短连续片段，逐字摘录，不加评注。\n稿件：{context}\n提问：{question}",
+      "s4": "先看要回答的问题：{question}\n再读这段文字：{context}\n只抄录其中能准确作答的最短连续部分，不作解释。"
+    },
+    "ar": {
+      "s0": "انسخ من النص أقصر جواب حرفي فقط، بلا شرح.\nالنص: {context}\nالسؤال: {question}",
+      "s1": "يُرجى الاقتصار في الرد على أقصر عبارة تفي بالمطلوب، ونقلها من الوثيقة بحروفها دون أي إضافات.\nالوثيقة: {context}\nالسؤال: {question}",
+      "s2": "هل يمكنك أن تكتب لي أقصر إجابة تجدها هنا كما هي، من دون أن تضيف شيئًا؟\n{context}\nوسؤالي هو: {question}",
+      "s3": "بصفتك محررًا، راجع الفقرة وحدّد أقصر مقطع يجيب عن السؤال. أدرج المقطع وحده دون تعديل أو تعليق.\nالفقرة: {context}\nالسؤال: {question}",
+      "s4": "ما الجواب عن السؤال الآتي؟\n{question}\nاستخرجه من النص أدناه بأقل عدد ممكن من الكلمات، والتزم بألفاظه وترتيبها دون زيادة.\n{context}"
+    },
+    "ru": {
+      "s0": "Выпиши дословно только самый короткий фрагмент текста, отвечающий на вопрос. Ничего не добавляй.\nТекст: {context}\nВопрос: {question}",
+      "s1": "Просим привести в качестве ответа исключительно кратчайшую точную цитату из представленного документа без каких-либо пояснений.\nДокумент: {context}\nВопрос: {question}",
+      "s2": "Поможешь мне с вопросом? Просто скопируй из отрывка самый короткий ответ, ничего не меняя и не добавляя.\n{context}\n{question}",
+      "s3": "Ты редактор. Найди в материале ответ на вопрос и перенеси его без правок, оставив лишь минимально необходимый непрерывный фрагмент. Обойдись без комментариев.\nМатериал: {context}\nВопрос: {question}",
+      "s4": "На что нужно ответить: {question}\nГде искать: {context}\nВоспроизведи слово в слово только самый короткий отрывок, дающий ответ."
+    },
+    "de": {
+      "s0": "Kopiere nur die kürzeste Textstelle, die die Frage beantwortet. Ändere und ergänze nichts.\n\n{context}\n\nFrage: {question}",
+      "s1": "Bitte geben Sie ausschließlich den kürzesten Abschnitt des vorliegenden Dokuments wieder, der die nachstehende Frage beantwortet. Der Wortlaut ist unverändert und ohne Erläuterungen zu übernehmen.\n\n{context}\n\n{question}",
+      "s2": "Kannst du mir aus dem folgenden Text die kürzestmögliche Antwort herausschreiben? Bitte genau so, wie sie dort steht, und sonst nichts.\n\n{context}\n\n{question}",
+      "s3": "Du arbeitest im Lektorat und suchst ein passendes Zitat für die folgende Frage. Übernimm nur die kürzeste Passage, die sie beantwortet, wortgetreu und ohne Kommentar.\n\n{context}\n\n{question}",
+      "s4": "Worum es geht:\n{question}\n\nHier findest du die Antwort:\n{context}\n\nSchreibe nur die kürzeste passende Stelle ab, ohne etwas zu ändern oder hinzuzufügen."
+    }
+  },
+  "json_ner": {
+    "zh": {
+      "s0": "提取句中所有人名、组织名和地名，按类别以键值对形式列出：{text}",
+      "s1": "请对下列语句中出现的人员姓名、机构及团体名称、地理名称进行全面登记。请以各类别为键，相应的名称清单为值，汇总提交。\n{text}",
+      "s2": "帮我看看这句话里都提到了哪些人、哪些组织和哪些地方吧！用这三类做键，把各自的名字列成一组作为值就好。\n{text}",
+      "s3": "你是数据标注员，负责逐一找出句中的人物姓名、组织机构名和地名。将标注结果整理成键值表，每个类目对应一份完整的名称列表。\n{text}",
+      "s4": "{text}\n从上句中找出全部人名、团体及机构名称和地名。按“类别：名称列表”的格式分三项输出。"
+    },
+    "en": {
+      "s0": "Extract all names from this sentence. Return three keys—people, organizations, and geographic locations—each with a list of matching names.\n{text}",
+      "s1": "Please record every person, organization, and geographical place named in the following sentence. Present the findings as key–value pairs, with each category as a key and its corresponding list of names as the value.\n{text}",
+      "s2": "Could you pick out everyone, every organization, and every place mentioned by name here? Give me three labeled lists in a single dictionary.\n{text}",
+      "s3": "As a data editor, review the sentence below for names of people, organizations, and geographic locations. Build a mapping from each of these three categories to all the names that belong to it.\n{text}",
+      "s4": "{text}\nSort all the names in the sentence above into three groups: people, organizations, and places. Use each group label as a key paired with a list of its entries."
+    },
+    "ru": {
+      "s0": "Извлеки все имена людей, названия организаций и географических объектов. Для каждой категории запиши пару «ключ — список»: {text}",
+      "s1": "Просим представить сведения обо всех упомянутых лицах, организациях и географических объектах в виде трёх пар «категория — перечень имён или названий». Предложение для обработки: {text}",
+      "s2": "Можешь выписать отсюда, как зовут всех людей и как называются все организации и места? Сделай три списка с подписями через двоеточие: {text}",
+      "s3": "Ты редактор справочника. Разбери предложение и заполни три поля карточки: «Персоны», «Организации», «Географические объекты». В каждом поле перечисли все соответствующие имена или названия из предложения: {text}",
+      "s4": "{text}\nНайди в этом предложении все имена людей, наименования организаций и географические названия. Сгруппируй их по типу, указав каждый тип как ключ, а список совпадений — как значение."
+    },
+    "es": {
+      "s0": "Extrae todos los nombres de personas, organizaciones y lugares geográficos. Usa cada categoría como clave y la lista de nombres como valor.\n{text}",
+      "s1": "Se solicita que identifique en el siguiente enunciado todos los nombres de personas, organizaciones y lugares geográficos. Presente los resultados en pares de clave y valor, con una lista de nombres por categoría.\n{text}",
+      "s2": "¿Me ayudas a encontrar todos los nombres de personas, organizaciones y lugares que aparecen en esta frase? Pon cada grupo bajo su propio rótulo, seguido de dos puntos y la lista correspondiente.\n{text}",
+      "s3": "Como responsable de la revisión de datos, examina la oración y registra todos los nombres propios que encuentres en tres campos: personas, organizaciones y lugares geográficos. Asigna a cada campo la lista que le corresponda.\n{text}",
+      "s4": "{text}\nAgrupa todos los nombres propios de la oración según designen a personas, organizaciones o lugares geográficos. Escribe cada categoría seguida de dos puntos y de la lista de nombres que le pertenecen."
+    },
+    "de": {
+      "s0": "Ermittle alle Namen von Personen, Organisationen und geografischen Orten. Gib jede Kategorie als Schlüssel und die zugehörige Namensliste als Wert aus.\n{text}",
+      "s1": "Bitte erfassen Sie sämtliche im folgenden Satz genannten Personen-, Organisations- und Ortsnamen. Verwenden Sie für die Aufstellung jeweils die Kategorienbezeichnung als Schlüssel und die entsprechenden Namen als Liste von Werten.\n{text}",
+      "s2": "Kannst du mir aus diesem Satz alle Namen von Menschen, Organisationen und Orten heraussuchen? Schreib bitte für jede der drei Gruppen die Überschrift hin und dahinter nach einem Doppelpunkt die Liste der Namen.\n{text}",
+      "s3": "Als Redaktionsassistent erstellst du ein Namensverzeichnis zum folgenden Satz. Lege für Personen, Organisationen und geografische Orte je ein Datenfeld an und trage dort alle zugehörigen Namen als Liste ein.\n{text}",
+      "s4": "{text}\nOrdne sämtliche Eigennamen aus diesem Satz den Rubriken „Personen“, „Organisationen“ und „geografische Orte“ zu. Führe jede Rubrik mit einem Doppelpunkt und der jeweiligen Namensliste auf."
+    },
+    "ar": {
+      "s0": "استخرج جميع أسماء الأشخاص والمنظمات والأماكن الجغرافية من الجملة التالية. اجعل كل فئة مفتاحًا وقائمة أسمائها قيمة له: {text}",
+      "s1": "يُرجى حصر كافة أسماء الأفراد والمؤسسات والمواقع الجغرافية الواردة في العبارة الآتية، وتقديمها في سجل من ثلاثة حقول يحمل كل منها عنوان الفئة ويضم قائمة بالأسماء التابعة لها: {text}",
+      "s2": "هل يمكنك أن تجمع لي كل أسماء الأشخاص والجهات والأماكن التي وردت في هذه الجملة؟ ضع بعد عنوان كل مجموعة نقطتين ثم قائمة بالأسماء: {text}",
+      "s3": "بصفتك محلل بيانات، راجع الجملة الآتية وصنّف كل ما ورد فيها من أسماء ضمن ثلاث فئات: أشخاص، ومنظمات، ومواقع جغرافية. اربط اسم كل فئة بقائمة تضم جميع عناصرها: {text}",
+      "s4": "{text}\nأعد ترتيب جميع الأسماء الواردة أعلاه في أزواج من المفاتيح والقيم، بحيث تكون المفاتيح «الأشخاص» و«الهيئات» و«الأماكن الجغرافية»، وتكون القيم قوائم الأسماء المقابلة."
+    }
+  },
+  "massive_action": {
+    "de": {
+      "s0": "Ermittle die gewünschte Aktion und alle zugehörigen Angaben aus „{utterance}“. Gib nur Schlüssel-Wert-Paare aus.",
+      "s1": "Bitte erfassen Sie den in „{utterance}“ erteilten Auftrag einschließlich sämtlicher maßgeblichen Einzelheiten. Verwenden Sie hierfür ausschließlich eine Aufstellung aus Feldbezeichnungen und zugehörigen Werten.",
+      "s2": "Kannst du mir aus „{utterance}“ heraussuchen, was zu tun ist und welche Angaben dafür wichtig sind? Schreib bitte nur die passenden Bezeichnungen mit den jeweiligen Werten hin.",
+      "s3": "Als Sprachassistent wandelst du die gesprochene Bitte „{utterance}“ in einen strukturierten Befehl um. Gib den auszuführenden Vorgang und alle zugehörigen Parameter ausschließlich als Schlüssel-Wert-Paare wieder.",
+      "s4": "„{utterance}“ – Bestimme, welche Handlung verlangt wird und welche Einzelheiten sie näher bestimmen. Gib ausschließlich Feldnamen mit den entsprechenden Werten aus."
+    },
+    "zh": {
+      "s0": "解析“{utterance}”，提取操作及全部关键参数。仅输出键值对形式的指令记录。",
+      "s1": "请对以下口头请求进行规范化处理：“{utterance}”。请将所请求的操作及各项关键参数以键值对形式完整列报，不附说明。",
+      "s2": "帮我看看这句话是想让你做什么：“{utterance}”。把要做的事和所有重要细节都按名称和值一一列出来就好，别加别的。",
+      "s3": "你是智能语音助手，负责将用户的口述转成可执行指令。收到“{utterance}”后，识别目标操作并提取全部关键参数，只返回由键值对组成的指令记录。",
+      "s4": "“{utterance}”——从这段话中找出要执行的动作和所有关键参数，仅以键值对形式输出完整指令。"
+    },
+    "ar": {
+      "s0": "استخرج الإجراء المطلوب وجميع معطياته من «{utterance}». أخرج سجلًا من أزواج المفاتيح والقيم فقط.",
+      "s1": "يرجى توثيق العملية المطلوبة وكافة البيانات المحددة لها في الطلب الشفهي «{utterance}». يُكتفى بسجل يقرن كل حقل بقيمته دون أي تعليق.",
+      "s2": "هل يمكنك أن تفهم ما أريد فعله حين أقول «{utterance}»؟ اكتب لي المطلوب وكل تفاصيله على شكل أسماء وقيم متقابلة، من دون شرح.",
+      "s3": "بصفتك مساعدًا صوتيًا، حوّل ما تسمعه إلى أمر قابل للتنفيذ: «{utterance}». اجعل ردك مقتصرًا على سجل يضم اسم الإجراء وكل معاملاته في صورة مفاتيح وقيم.",
+      "s4": "«{utterance}» — حدّد ما يُراد تنفيذه وكل ما يضبط تنفيذه، ثم ضع كل بند وقيمته في سجل واحد بلا إضافات."
+    },
+    "en": {
+      "s0": "Extract the requested action and all its parameters from “{utterance}”. Return only key-value pairs.",
+      "s1": "Please document the operation requested in “{utterance}” and all applicable details. Submit the record as key-value pairs without commentary.",
+      "s2": "Could you tell me what the speaker wants done in “{utterance}” and pick out every relevant detail? Just give me the names and values, please.",
+      "s3": "As a voice assistant, convert “{utterance}” into an executable command record. Include only named fields for the action and its arguments.",
+      "s4": "“{utterance}” — Identify the task and every parameter the speaker supplied. Write nothing but key-value pairs."
+    },
+    "ru": {
+      "s0": "Определи действие и извлеки все его параметры из запроса «{utterance}». Выведи только пары «ключ — значение».",
+      "s1": "Просим оформить результаты разбора обращения «{utterance}» в виде записи с полями и их значениями. Укажите требуемое действие и все существенные параметры без дополнительных пояснений.",
+      "s2": "Можешь разобрать, что я прошу сделать, когда говорю «{utterance}»? Запиши само действие и все важные детали в виде пар «название — значение», без комментариев.",
+      "s3": "Ты — голосовой помощник. Преобразуй услышанную фразу «{utterance}» в команду для выполнения. Верни только набор именованных полей со значениями для действия и каждого его параметра.",
+      "s4": "«{utterance}» — выдели из этой реплики действие и все уточняющие его сведения. Представь результат исключительно в формате «ключ: значение»."
+    },
+    "es": {
+      "s0": "Extrae la acción y todos los parámetros de «{utterance}». Devuelve solo pares de clave y valor.",
+      "s1": "Se ruega consignar la operación solicitada en «{utterance}» y todos los datos pertinentes en un registro de campos y valores. Omita cualquier comentario adicional.",
+      "s2": "¿Me sacas de «{utterance}» qué hay que hacer y todos los detalles que hacen falta? Dame solo el nombre de cada dato y su valor.",
+      "s3": "Como asistente de voz, convierte la petición «{utterance}» en una orden estructurada. Incluye únicamente la acción y todos sus parámetros en forma de pares de clave y valor.",
+      "s4": "«{utterance}». Identifica qué se pide y con qué condiciones. Presenta exclusivamente la acción y cada detalle relevante en su propio campo con su valor correspondiente."
+    }
+  },
+  "symbolic_math": {
+    "en": {
+      "s0": "Solve this problem. Show brief calculation steps and put only the final number on the last line.\n{question}",
+      "s1": "Please provide a concise record of the calculations required to solve the following problem. The final line must contain the numerical answer alone.\n{question}",
+      "s2": "Could you show me how you get the answer in a few quick steps? Leave just the number on the last line.\n{question}",
+      "s3": "Act as a math tutor and walk your student through the arithmetic briefly. Finish with the result in numerals on a line by itself.\n{question}",
+      "s4": "{question}\nWrite out the key calculations in short form. Give only the numeric answer on the bottom line."
+    },
+    "zh": {
+      "s0": "解这道题，简写计算步骤。最后一行只写答案的数值。\n{question}",
+      "s1": "请按以下要求作答：简要列明计算过程，末行仅填写最终数值。\n{question}",
+      "s2": "能帮我算算这道题吗？简单写写你是怎么算的，最后一行只留得出的数字就好。\n{question}",
+      "s3": "你是一名小学数学老师，请用几步算式给学生示范解法。把最终答案单独写在最后一行，不带单位或说明。\n{question}",
+      "s4": "{question}\n先用简短的算式展示求解过程，再另起一行收尾，只写所求的数值。"
+    },
+    "ar": {
+      "s0": "حلّ المسألة وبيّن خطوات الحساب بإيجاز. اكتب الجواب النهائي بالأرقام وحدها في السطر الأخير.\n{question}",
+      "s1": "يرجى تقديم حلّ للمسألة الآتية مع عرض موجز للعمليات الحسابية، وتخصيص السطر الأخير للقيمة العددية النهائية دون سواها.\n{question}",
+      "s2": "هل يمكنك أن تريني باختصار كيف تحسب المطلوب هنا؟ ضع لي الناتج بالأرقام فقط في آخر سطر.\n{question}",
+      "s3": "بصفتك معلّمًا للرياضيات، وضّح للتلميذ خطوات الحلّ الحسابية في عبارات قصيرة. اختم بسطر لا يحوي سوى الجواب النهائي بالأرقام.\n{question}",
+      "s4": "{question}\nأظهر بإيجاز ما أجريته من حسابات للوصول إلى النتيجة. أفرد لها السطر الأخير واكتبها بالأرقام فقط."
+    },
+    "es": {
+      "s0": "Resuelve el problema y muestra los cálculos en pocos pasos. Escribe solo el resultado numérico en la última línea.\n{question}",
+      "s1": "Se solicita que exponga brevemente las operaciones efectuadas. Reserve el último renglón exclusivamente para la respuesta en cifras.\n{question}",
+      "s2": "¿Me ayudas con esto? Cuéntame en pocas palabras cómo haces las cuentas y al final pon el número solo en una línea aparte.\n{question}",
+      "s3": "Como docente de primaria, explica paso a paso y de forma breve cómo llegas a la solución. Deja únicamente el valor numérico en la última línea.\n{question}",
+      "s4": "{question}\nIndica en orden y sin extenderte qué cálculos has hecho. En el último renglón debe aparecer solo el número obtenido."
+    },
+    "de": {
+      "s0": "Löse die Aufgabe und zeige kurz die Rechenschritte. Schreibe in die letzte Zeile nur das Ergebnis als Zahl.\n\n{question}",
+      "s1": "Bitte bearbeiten Sie die folgende Sachaufgabe und dokumentieren Sie den Lösungsweg in knapper Form. Geben Sie in der letzten Zeile ausschließlich den Zahlenwert des Ergebnisses an.\n\n{question}",
+      "s2": "Kannst du mir kurz vorrechnen, wie du auf die Lösung kommst? Ganz unten sollte dann nur noch die Zahl stehen.\n\n{question}",
+      "s3": "Als Nachhilfelehrer erklärst du in wenigen Schritten, wie man diese Aufgabe löst. Für das Endergebnis reservierst du die letzte Zeile, in der nur die Zahl stehen darf.\n\n{question}",
+      "s4": "{question}\n\nHalte den Rechenweg kurz fest. Setze die Antwort als reine Zahl in die letzte Zeile."
+    },
+    "ru": {
+      "s0": "Реши задачу и кратко покажи вычисления. На последней строке напиши только число.\n{question}",
+      "s1": "Просим представить решение с краткой записью арифметических действий. В последней строке укажите исключительно числовой ответ.\n{question}",
+      "s2": "Поможешь мне с этой задачкой? Покажи вкратце, как ты считаешь, а в конце оставь на отдельной строке только получившееся число.\n{question}",
+      "s3": "Ты репетитор по математике. Коротко разбери с учеником каждый шаг расчёта. Заверши разбор строкой, содержащей только число в ответе.\n{question}",
+      "s4": "{question}\nЗапиши по порядку, что и как нужно посчитать, без подробных пояснений. Вынеси ответ на последнюю строку без слов и единиц измерения, только числом."
+    }
+  },
+  "logic_nli": {
+    "zh": {
+      "s0": "判断前提与假设的逻辑关系。\n前提：{premise}\n假设：{hypothesis}\n只回答“蕴含”“中立”“矛盾”中的一项。",
+      "s1": "请依据下列已知陈述，对待核陈述作出逻辑判定。\n已知陈述：{premise}\n待核陈述：{hypothesis}\n判定结果仅限填写“蕴含”“中立”“矛盾”三者之一。",
+      "s2": "帮我看看，光凭第一句话能不能断定第二句话是对是错？\n第一句：{premise}\n第二句：{hypothesis}\n从“蕴含”“中立”“矛盾”里挑一个回复我就好。",
+      "s3": "你是语料标注员，负责给下面的句对分类。\n原句：{premise}\n推断句：{hypothesis}\n根据原句对推断句的支持或排斥情况，只输出一个标签：“蕴含”“中立”或“矛盾”。",
+      "s4": "待验证的说法：{hypothesis}\n可用的依据：{premise}\n这份依据能证实该说法、无法确定其真假，还是能否定它？仅回答“蕴含”“中立”“矛盾”之一。"
+    },
+    "en": {
+      "s0": "Classify the logical relationship between the premise and the hypothesis.\nPremise: {premise}\nHypothesis: {hypothesis}\nReply with only one label: entailment, neutral, or contradiction.",
+      "s1": "Please assess the following hypothesis in light of the stated premise.\nPremise: {premise}\nHypothesis: {hypothesis}\nYour response must consist solely of one of these terms: entailment, neutral, or contradiction.",
+      "s2": "Can you tell me whether the second statement follows from the first, leaves room for doubt, or conflicts with it?\nFirst: {premise}\nSecond: {hypothesis}\nJust say one of these: entailment, neutral, or contradiction.",
+      "s3": "As a quality reviewer, check whether the source supports, leaves open, or rules out the proposed conclusion.\nSource: {premise}\nProposed conclusion: {hypothesis}\nReturn exactly one tag and nothing else: entailment, neutral, or contradiction.",
+      "s4": "Hypothesis: {hypothesis}\nPremise: {premise}\nDecide what the premise implies about the hypothesis. Answer with only one of the following: entailment, neutral, or contradiction."
+    },
+    "ru": {
+      "s0": "Определи, как второе утверждение связано с первым.\n{premise}\n{hypothesis}\nОтветь только одним словом: «следование», «нейтрально» или «противоречие».",
+      "s1": "Просим установить логическое соотношение между исходным положением и гипотезой.\nИсходное положение: {premise}\nГипотеза: {hypothesis}\nВ ответе укажите только один из трёх вариантов: «следование», «нейтрально», «противоречие».",
+      "s2": "Поможешь разобраться, вытекает ли второе из первого, неясно это или одно исключает другое?\n{premise}\n{hypothesis}\nНапиши только одно слово: «следование», «нейтрально» или «противоречие».",
+      "s3": "Ты занимаешься разметкой данных. Подбери для пары высказываний метку, которая отражает связь второго с первым.\n{premise}\n{hypothesis}\nВерни только одну метку: «следование», «нейтрально» или «противоречие».",
+      "s4": "Проверяемый вывод: {hypothesis}\nПосылка: {premise}\nОцени, следует ли вывод из посылки, остаётся ли вопрос открытым или вывод противоречит посылке. Выбери ровно один вариант без пояснений: «следование», «нейтрально» или «противоречие»."
+    },
+    "es": {
+      "s0": "Clasifica la relación lógica entre la premisa y la hipótesis.\nPremisa: {premise}\nHipótesis: {hypothesis}\nResponde solo con una de estas etiquetas: implicación, neutral, contradicción.",
+      "s1": "Se solicita que determine si la información aportada permite confirmar o descartar la afirmación propuesta.\nInformación aportada: {premise}\nAfirmación propuesta: {hypothesis}\nConsigne únicamente una de las siguientes opciones: implicación, neutral, contradicción.",
+      "s2": "Si damos por cierto lo primero, ¿dirías que lo segundo tiene que ser verdad, que no se sabe o que es imposible?\n1. {premise}\n2. {hypothesis}\nContéstame con una sola palabra: implicación, neutral o contradicción.",
+      "s3": "Como responsable de revisar los datos, evalúa cada conclusión a partir del enunciado de referencia.\nEnunciado de referencia: {premise}\nConclusión: {hypothesis}\nDevuelve una única categoría: implicación, neutral o contradicción.",
+      "s4": "Hipótesis que se ha de evaluar: {hypothesis}\nPremisa de partida: {premise}\nDecide si la hipótesis se deduce de la premisa, queda sin resolver o resulta incompatible con ella. Escribe solo una de estas tres opciones: implicación, neutral, contradicción."
+    },
+    "de": {
+      "s0": "Bestimme das logische Verhältnis der zweiten Aussage zur ersten.\n1. {premise}\n2. {hypothesis}\nAntworte nur mit „Folgerung“, „neutral“ oder „Widerspruch“.",
+      "s1": "Bitte prüfen Sie, ob die nachstehende Behauptung aus dem angegebenen Sachverhalt folgt, mit ihm unvereinbar ist oder offenbleibt.\nSachverhalt: {premise}\nBehauptung: {hypothesis}\nVerwenden Sie für Ihre Antwort ausschließlich eine der drei Bezeichnungen „Folgerung“, „neutral“ oder „Widerspruch“.",
+      "s2": "Nehmen wir mal an, das hier stimmt: {premise}\nWas meinst du, muss dann auch das hier stimmen, kann es gar nicht stimmen oder wissen wir das nicht genau?\n{hypothesis}\nSchreib bitte nur eines dieser Wörter: „Folgerung“, „neutral“ oder „Widerspruch“.",
+      "s3": "Als Lektor prüfst du, ob der Entwurf die Schlussaussage zwingend stützt, ihr widerspricht oder keine Entscheidung zulässt.\nEntwurf: {premise}\nSchlussaussage: {hypothesis}\nGib als Prüfergebnis genau eines der folgenden Wörter aus: „Folgerung“, „neutral“ oder „Widerspruch“.",
+      "s4": "Zu beurteilen ist diese These: {hypothesis}\nGrundlage dafür ist folgende Annahme: {premise}\nErgibt sich die These zwingend aus der Annahme, bleibt sie ungewiss oder steht sie dazu im Widerspruch? Antworte ausschließlich mit einem der drei Ausdrücke „Folgerung“, „neutral“ oder „Widerspruch“."
+    },
+    "ar": {
+      "s0": "حدّد علاقة العبارة الثانية بالأولى:\n{premise}\n{hypothesis}\nأجب بكلمة واحدة فقط: استلزام، محايد، تناقض.",
+      "s1": "يُرجى تصنيف الفرضية في ضوء المقدمة الواردة أدناه.\nالمقدمة: {premise}\nالفرضية: {hypothesis}\nيُكتفى في الرد بأحد التصنيفات الآتية دون غيره: استلزام، محايد، تناقض.",
+      "s2": "هل يمكنك أن تخبرني إن كانت الجملة الأولى تعني بالضرورة أن الثانية صحيحة أم تنفيها أم تترك الأمر مفتوحًا؟\n{premise}\n{hypothesis}\nاختر لي كلمة واحدة فقط من بين: استلزام، محايد، تناقض.",
+      "s3": "بصفتك مراجعًا للبيانات، قيّم مدى توافق الادعاء مع المعلومة المعطاة.\nالمعلومة: {premise}\nالادعاء: {hypothesis}\nسجّل وسمًا واحدًا فقط من القائمة: استلزام، محايد، تناقض.",
+      "s4": "النتيجة المقترحة: {hypothesis}\nالمعطى: {premise}\nهل يقتضي المعطى هذه النتيجة أم يستبعدها أم لا يحسمها؟ اقتصر على خيار واحد: استلزام، محايد، تناقض."
+    }
+  }
+}

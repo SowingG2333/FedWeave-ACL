@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+runs/
+*.pt
+*.log
+.env
+/data/fedclash/
+/data/upstream/
+/data/.build-*/
+*.jsonl
+*.parquet

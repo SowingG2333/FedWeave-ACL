@@ -1,0 +1,210 @@
+{
+  "xquad": {
+    "repo": "google/xquad",
+    "revision": "51adfef1c1287aab1d2d91b5bead9bcfb9c68583",
+    "files": {
+      "en": {
+        "path": "xquad.en/validation-00000-of-00001.parquet",
+        "sha256": "e769714c0b750622a2a70e3b5250f6040ef8578e859dff0b9faf4612287e0083"
+      },
+      "zh": {
+        "path": "xquad.zh/validation-00000-of-00001.parquet",
+        "sha256": "6d9033e82b2a1dbf67b66025e84fab9a44e13dc91401e4914a9529db784146f6"
+      },
+      "ru": {
+        "path": "xquad.ru/validation-00000-of-00001.parquet",
+        "sha256": "90034e23fcdf29dbfc589951a160240cbf8e82afcb10995cfaf7e4ea98d10232"
+      },
+      "de": {
+        "path": "xquad.de/validation-00000-of-00001.parquet",
+        "sha256": "b52b5c144d88c0dc44096c26ecbc5a9b799416456a86e5aaa272171fb529c145"
+      },
+      "es": {
+        "path": "xquad.es/validation-00000-of-00001.parquet",
+        "sha256": "69b6ad587e2ebcb0b00105f6736661154f9b1ce95eaa581bcac240d6edfc11ce"
+      },
+      "ar": {
+        "path": "xquad.ar/validation-00000-of-00001.parquet",
+        "sha256": "5af9e1a441be52d406aa2cf095aadd319fb4173463f363ee79ff3049ce037d0f"
+      }
+    }
+  },
+  "wikiann": {
+    "repo": "unimelb-nlp/wikiann",
+    "revision": "f0a3be6dc5564c0cc4150bb660144800a1f539d4",
+    "files": {
+      "en-train": {
+        "path": "en/train-00000-of-00001.parquet",
+        "sha256": "ea0f7f3ca6e740b2a74159204debd74696447de0d55cb3f4134167cbb75922fd"
+      },
+      "en-test": {
+        "path": "en/test-00000-of-00001.parquet",
+        "sha256": "e64d864f75ba40b4265d352fad243fa9bf91716284699103a0f8e4c3610725c0"
+      },
+      "zh-train": {
+        "path": "zh/train-00000-of-00001.parquet",
+        "sha256": "6dc687ea710dbb1b577123b8df880dae5b862f54832838848a5d4a1c27dbf558"
+      },
+      "zh-test": {
+        "path": "zh/test-00000-of-00001.parquet",
+        "sha256": "8a7fcb7964e739760fe07069a76945b1d87432c2ef8744cfea65d04b8a8e026e"
+      },
+      "ru-train": {
+        "path": "ru/train-00000-of-00001.parquet",
+        "sha256": "ca6bf711bb4acbac798dd8f44138eec4a915f9912454ca3935a3df6806f35a0d"
+      },
+      "ru-test": {
+        "path": "ru/test-00000-of-00001.parquet",
+        "sha256": "503fa6a045e6938c30ec035d263afa34f5d8c23728de585984664a300498ba1f"
+      },
+      "de-train": {
+        "path": "de/train-00000-of-00001.parquet",
+        "sha256": "898696769207980c183893ad8aceaa1b19669391b4ce31b5cf74ed44e30e6f1a"
+      },
+      "de-test": {
+        "path": "de/test-00000-of-00001.parquet",
+        "sha256": "207da58d15dc56d708dba45ad1bd960c0a32ba8cfa65bc16075495d2a5998d98"
+      },
+      "es-test": {
+        "path": "es/test-00000-of-00001.parquet",
+        "sha256": "049ed67f3a4261eea489b032791bc6b59fb89da35879c287bf59cf2695ee2d7f"
+      },
+      "ar-test": {
+        "path": "ar/test-00000-of-00001.parquet",
+        "sha256": "3e92ab4ac4b8d51d0abf4013883828e5101b20657174d461e6114ed71e10b3f0"
+      }
+    }
+  },
+  "massive": {
+    "repo": "AmazonScience/massive",
+    "revision": "ed58ac423a2f4121720918bf5301577edce4ffd3",
+    "files": {
+      "en-train": {
+        "path": "en-US/train/0000.parquet",
+        "sha256": "9c8b3ce8a96ec3b0d4aee104d8778d9f6bacdbd18f2cea232f6d8333d24401b1"
+      },
+      "en-test": {
+        "path": "en-US/test/0000.parquet",
+        "sha256": "c418da9a5f3a7425b5cf44941bcea032a31040dbda2da85e0dd9323785c7731e"
+      },
+      "zh-train": {
+        "path": "zh-CN/train/0000.parquet",
+        "sha256": "ff3f4ff65f2e7419ec8ee01f9e5e8f50b500fd1fdc4affcb29dc57e04aa7a6bf"
+      },
+      "zh-test": {
+        "path": "zh-CN/test/0000.parquet",
+        "sha256": "7eca92a47e6bffeec3fc7de751948b82904680353a42eef7e8c6fdbe89adb2db"
+      },
+      "ru-train": {
+        "path": "ru-RU/train/0000.parquet",
+        "sha256": "89ecdc8ddfd00b38d05624c8061dbd10ea7b63f4587ee82750e0e48ebdfb91eb"
+      },
+      "ru-test": {
+        "path": "ru-RU/test/0000.parquet",
+        "sha256": "d53f1c58d753e64b7cf7f10face6c4a57ac93e7f9db82826b43058eacaf2e46a"
+      },
+      "de-train": {
+        "path": "de-DE/train/0000.parquet",
+        "sha256": "49ae57c8c2ee50f5d14df0fbbb275b3c2429ba71ec0e823ee975d40ed6c6bbdc"
+      },
+      "de-test": {
+        "path": "de-DE/test/0000.parquet",
+        "sha256": "3f15d6dcac758a56b4528a06b002252846208ebb8101f6159bc16ed836c55982"
+      },
+      "es-test": {
+        "path": "es-ES/test/0000.parquet",
+        "sha256": "ca94eebc836e61e8bc530966c6565bb2c2b9d6184cc910c767c7fa6a9563de19"
+      },
+      "ar-test": {
+        "path": "ar-SA/test/0000.parquet",
+        "sha256": "fabc7afec26a29ec31c2deb016d47f9a4e38c33fa63c4b92b9f069e2b9f1054c"
+      }
+    }
+  },
+  "mathoctopus": {
+    "repo": "Emulated-Inc/multilingual-grade-school-math-training-pool",
+    "revision": "a9fc985b9f8386d8efb5c741dd9382371b370581",
+    "files": {
+      "train": {
+        "path": "sources/mathoctopus_parallel/MGSM8KInstruct_Parallel.json",
+        "sha256": "c2653e22e05fd139245a938153839dd021948de46b3797e518015f50544c4ecb"
+      }
+    }
+  },
+  "mgsm": {
+    "repo": "CohereLabs/global-mgsm",
+    "revision": "29087245a1a9788d4e0413f4927e994d49633bbb",
+    "files": {
+      "en": {
+        "path": "en/test.parquet",
+        "sha256": "2ba4082fc67564e909c0321deb0b4f88cb61954331119de814e9bb11a1bd30f0"
+      },
+      "zh": {
+        "path": "zh/test.parquet",
+        "sha256": "d632b2094c7271ef79ec924c170f6ef518d246544d119facb5dfdbd0835d25b6"
+      },
+      "ru": {
+        "path": "ru/test.parquet",
+        "sha256": "ea6f7cdc80cd1b925471be51bebf5a01d1253f8fb55dc0205a934a29124ab69e"
+      },
+      "de": {
+        "path": "de/test.parquet",
+        "sha256": "df13105d63ab8f83030738d27bee16ec7901437161513abb7b5816a5ff0639a9"
+      },
+      "es": {
+        "path": "es/test.parquet",
+        "sha256": "f558e3e608922bc15d1d4af4c11eb2cba62133208288802752376bc408411a33"
+      },
+      "ar": {
+        "path": "ar/test.parquet",
+        "sha256": "da36dd4cce6ca840c034e884866541269c12cf50710148045ff8bc6a5345b589"
+      }
+    }
+  },
+  "xnli": {
+    "repo": "facebook/xnli",
+    "revision": "b8dd5d7af51114dbda02c0e3f6133f332186418e",
+    "files": {
+      "en-train": {
+        "path": "en/validation-00000-of-00001.parquet",
+        "sha256": "42961a7b66dee147da655d78db8cbaac97b3dbcf898009acffec6cda2d80f2bf"
+      },
+      "en-test": {
+        "path": "en/test-00000-of-00001.parquet",
+        "sha256": "8f0fd1e105091e0f11cd37f9b2bc382f16de9949aa9471e1366b2605ba037167"
+      },
+      "zh-train": {
+        "path": "zh/validation-00000-of-00001.parquet",
+        "sha256": "a028221cd83ff84d8dcebc6da36a123a1371bb98ab89b50d82eea31b12aeb68c"
+      },
+      "zh-test": {
+        "path": "zh/test-00000-of-00001.parquet",
+        "sha256": "0588db7da3ed00a677dc6ac521e9b3e1c8ecf286ea0c2182b9a6a346b22c4645"
+      },
+      "ru-train": {
+        "path": "ru/validation-00000-of-00001.parquet",
+        "sha256": "5a75ecd12d4145e2eefe22c08cb4ae4b966d18ce7452bdf26ee04f2d4c499078"
+      },
+      "ru-test": {
+        "path": "ru/test-00000-of-00001.parquet",
+        "sha256": "2d939fb4f7f2b61a863fb85dde9f6ef0221dde161fb86170fb10c27ea7d9d4d0"
+      },
+      "de-train": {
+        "path": "de/validation-00000-of-00001.parquet",
+        "sha256": "68f6b30f13ba0fb92acf2567edd7cb1ec26a6b8b38c2274eb6f140fb7075f66e"
+      },
+      "de-test": {
+        "path": "de/test-00000-of-00001.parquet",
+        "sha256": "c25f5695d21673dbe966bac7b3c6a1e2df369431976928565c3cc56838f5632b"
+      },
+      "es-test": {
+        "path": "es/test-00000-of-00001.parquet",
+        "sha256": "c0159c9a734d7d0683d20a9850adcf3e214a49179b6517fea5868744bfd99886"
+      },
+      "ar-test": {
+        "path": "ar/test-00000-of-00001.parquet",
+        "sha256": "89521231aa5f8404c46fcc5d421a9453819ca48bb99590680fa31fb8c82cf8bd"
+      }
+    }
+  }
+}
